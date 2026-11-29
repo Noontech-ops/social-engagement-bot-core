@@ -29,7 +29,7 @@ This Python backend monitors Twitter or LinkedIn (with API), drafts tone-aware r
 
 ## Setup
 
-1. `git clone https://github.com/yourhandle/social-engagement-bot-core.git`
+1. `git clone https://github.com/Noontech-ops/social-engagement-bot-core.git`
 2. `pip install -r requirements.txt`
 3. Copy `.env.example` to `.env` and fill in your secrets.
 4. Run locally: `python src/main.py`
